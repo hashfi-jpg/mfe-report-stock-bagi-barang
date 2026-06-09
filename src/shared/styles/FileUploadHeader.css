@@ -1,0 +1,32 @@
+::file-selector-button {
+    display: none;
+}
+
+.inputfile-input {
+    font-feature-settings: var(--font-feature-settings, normal);
+    font-size: 1rem;
+    color: var(--surface-700);
+    background: var(--surface-0);
+    padding: 0.75rem 0.75rem;
+    border: 1px solid var(--surface-400);
+    transition: background-color 0.2s, color 0.2s, border-color 0.2s, box-shadow 0.2s;
+    appearance: none;
+    border-radius: 6px;
+    outline-color: transparent;
+}
+
+.invalid-input {
+    border-color: var(--red-600);
+}
+
+.actions-row {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.browse-input {
+    width: 200px;
+}
+

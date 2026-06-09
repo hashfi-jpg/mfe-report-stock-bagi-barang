@@ -1,0 +1,14 @@
+/* import dulu font poppins dari lokal */
+@font-face {
+    font-family: Arial, sans-serif;
+}
+
+/* Override global */
+:root {
+    --font-family: 'Poppins', sans-serif !important;
+}
+
+/* Optional: force override PrimeReact base */
+body {
+    font-family: 'Poppins', sans-serif !important;
+}

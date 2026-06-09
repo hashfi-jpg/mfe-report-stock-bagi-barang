@@ -1,0 +1,12 @@
+.CloseButton{
+    scale: 0.6;
+}
+
+.CloseButton.p-button.p-button-outlined {
+    height: 1.5rem;
+    border-width: 2px;
+    border-radius: 7px;
+    background: transparent !important;
+    color: var(--surface-100) !important;
+    border-color: var(--surface-100) !important;
+}

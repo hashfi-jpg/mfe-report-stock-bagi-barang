@@ -1,0 +1,66 @@
+import org.jenkinsci.plugins.pipeline.modeldefinition.Utils 
+
+def buildNumber = env.BUILD_NUMBER as int
+if (buildNumber > 1) milestone(buildNumber - 1)
+milestone(buildNumber)
+
+//GIT CHECKOUT
+def git_credentials_id = scm.userRemoteConfigs[0].credentialsId
+def git_repo = scm.userRemoteConfigs[0].url
+def git_branch = scm.branches[0].name
+
+// PREPARE
+def project_name = 'MFE-Sample'
+
+
+node {
+    stage ('Checkout'){
+        git url: "${git_repo}", branch: "${git_branch}", credentialsId: "${git_credentials_id}"
+        resultlog = sh(returnStdout: true, script: 'git log  -1 --pretty=%B')
+        resultlog = resultlog.toLowerCase()
+        env.NODEJS_HOME = "${tool 'nodejs_22'}"
+        sh 'echo $NODEJS_HOME'
+        // on linux / mac
+        env.PATH="${env.NODEJS_HOME}/bin:${env.PATH}"
+         
+        sh 'npm --version'
+    }
+
+    stage ('Test'){
+        sh 'npm install'
+        sh 'npm test'
+    }
+
+    stage('SonarQube') {
+        def scannerHome = tool 'SonarScanner';
+            withSonarQubeEnv('Sonar Server') {
+                sh """
+                    ${scannerHome}/bin/sonar-scanner \
+                    -Dsonar.projectKey=${project_name} \
+                    -Dsonar.projectName=${project_name} \
+                    -Dsonar.sources=. \
+                    -Dsonar.inclusions=**/*.js,**/*.jsx,**/*.ts,**/*.tsx \
+                    -Dsonar.exclusions=**/node_modules/**,**/dist/**,**/build/**,**/*.test.js,**/*.spec.js,**/__tests__/**,**/*.config.js,**/*.env*,**/*.css,**/*.html \
+                    -Dsonar.javascript.lcov.reportPaths=./coverage/lcov.info
+                """
+            }
+    }
+
+    stage("Quality Gate") {
+        withSonarQubeEnv('Sonar Server') {
+        sleep(time: 15, unit: 'SECONDS')
+        timeout(time: 1, unit: 'HOURS') {
+            try {
+                def qg = waitForQualityGate()
+                if (qg.status != 'OK') {
+                    echo "WARNING: Quality Gate failed with status: ${qg.status}"
+                } else {
+                    echo "Quality Gate passed"
+                }
+            } catch (e) {
+                echo "WARNING: waitForQualityGate failed: ${e.getMessage()}"
+                }
+            }
+        }
+    }
+}

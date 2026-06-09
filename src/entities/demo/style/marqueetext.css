@@ -1,0 +1,39 @@
+.marquee-container {
+    width: 100%;
+    overflow: hidden;
+    white-space: nowrap;
+    position: relative;
+    background-color: var(--surface-card);
+}
+
+.marquee-content {
+    display: inline-block;
+    padding-left: 100%;
+    animation: scroll-left linear infinite;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.marquee-container.right .marquee-content {
+    padding-left: 0;
+    padding-right: 100%;
+    animation: scroll-right linear infinite;
+}
+
+@keyframes scroll-left {
+    0% {
+        transform: translateX(100%);
+    }
+    100% {
+        transform: translateX(-100%);
+    }
+}
+
+@keyframes scroll-right {
+    0% {
+        transform: translateX(-100%);
+    }
+    100% {
+        transform: translateX(100%);
+    }
+}

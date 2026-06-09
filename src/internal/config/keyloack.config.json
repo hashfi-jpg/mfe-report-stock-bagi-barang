@@ -1,0 +1,6 @@
+{
+  "keycloak_url": "http://10.10.108.91:8086",
+  "realm": "SCM",
+  "client_id": "localscm",
+  "backend_token_url": "http://localhost/api/msf_iam/auth/token"
+}

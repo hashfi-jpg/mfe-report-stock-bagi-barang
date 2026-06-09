@@ -1,0 +1,4 @@
+/* Custom styles for inquiries-isi-nama */
+.inquiries-isi-nama-page .p-datatable .p-datatable-tbody > tr > td {
+    padding: 0.5rem 1rem;
+}

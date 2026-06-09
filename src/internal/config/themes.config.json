@@ -1,0 +1,59 @@
+{
+  "themesApp": [
+    { "label": "SCM", "value": "http://10.10.108.91/themes/lara-light-amber/theme.css" },
+
+    { "label": "Bootstrap 4 Light Blue", "value": "https://unpkg.com/primereact/resources/themes/bootstrap4-light-blue/theme.css" },
+    { "label": "Bootstrap 4 Light Purple", "value": "https://unpkg.com/primereact/resources/themes/bootstrap4-light-purple/theme.css" },
+    { "label": "Bootstrap 4 Dark Blue", "value": "https://unpkg.com/primereact/resources/themes/bootstrap4-dark-blue/theme.css" },
+    { "label": "Bootstrap 4 Dark Purple", "value": "https://unpkg.com/primereact/resources/themes/bootstrap4-dark-purple/theme.css" },
+
+    { "label": "Material (md) Light Indigo", "value": "https://unpkg.com/primereact/resources/themes/md-light-indigo/theme.css" },
+    { "label": "Material (md) Light Deep Purple", "value": "https://unpkg.com/primereact/resources/themes/md-light-deeppurple/theme.css" },
+    { "label": "Material (md) Dark Indigo", "value": "https://unpkg.com/primereact/resources/themes/md-dark-indigo/theme.css" },
+    { "label": "Material (md) Dark Deep Purple", "value": "https://unpkg.com/primereact/resources/themes/md-dark-deeppurple/theme.css" },
+
+    { "label": "Material (mdc) Light Indigo", "value": "https://unpkg.com/primereact/resources/themes/mdc-light-indigo/theme.css" },
+    { "label": "Material (mdc) Light Deep Purple", "value": "https://unpkg.com/primereact/resources/themes/mdc-light-deeppurple/theme.css" },
+    { "label": "Material (mdc) Dark Indigo", "value": "https://unpkg.com/primereact/resources/themes/mdc-dark-indigo/theme.css" },
+    { "label": "Material (mdc) Dark Deep Purple", "value": "https://unpkg.com/primereact/resources/themes/mdc-dark-deeppurple/theme.css" },
+
+    { "label": "Tailwind Light", "value": "https://unpkg.com/primereact/resources/themes/tailwind-light/theme.css" },
+
+    { "label": "Fluent Light", "value": "https://unpkg.com/primereact/resources/themes/fluent-light/theme.css" },
+
+    { "label": "Lara Light Indigo", "value": "https://unpkg.com/primereact/resources/themes/lara-light-indigo/theme.css" },
+    { "label": "Lara Light Blue", "value": "https://unpkg.com/primereact/resources/themes/lara-light-blue/theme.css" },
+    { "label": "Lara Light Purple", "value": "https://unpkg.com/primereact/resources/themes/lara-light-purple/theme.css" },
+    { "label": "Lara Light Teal", "value": "https://unpkg.com/primereact/resources/themes/lara-light-teal/theme.css" },
+    { "label": "Lara Light Cyan", "value": "https://unpkg.com/primereact/resources/themes/lara-light-cyan/theme.css" },
+    { "label": "Lara Light Amber", "value": "https://unpkg.com/primereact/resources/themes/lara-light-amber/theme.css" },
+    { "label": "Lara Dark Indigo", "value": "https://unpkg.com/primereact/resources/themes/lara-dark-indigo/theme.css" },
+    { "label": "Lara Dark Blue", "value": "https://unpkg.com/primereact/resources/themes/lara-dark-blue/theme.css" },
+    { "label": "Lara Dark Purple", "value": "https://unpkg.com/primereact/resources/themes/lara-dark-purple/theme.css" },
+    { "label": "Lara Dark Teal", "value": "https://unpkg.com/primereact/resources/themes/lara-dark-teal/theme.css" },
+    { "label": "Lara Dark Cyan", "value": "https://unpkg.com/primereact/resources/themes/lara-dark-cyan/theme.css" },
+    { "label": "Lara Dark Amber", "value": "https://unpkg.com/primereact/resources/themes/lara-dark-amber/theme.css" },
+    { "label": "Saga Blue", "value": "https://unpkg.com/primereact/resources/themes/saga-blue/theme.css" },
+    { "label": "Saga Green", "value": "https://unpkg.com/primereact/resources/themes/saga-green/theme.css" },
+    { "label": "Saga Orange", "value": "https://unpkg.com/primereact/resources/themes/saga-orange/theme.css" },
+    { "label": "Saga Purple", "value": "https://unpkg.com/primereact/resources/themes/saga-purple/theme.css" },
+    { "label": "Vela Blue (Dark)", "value": "https://unpkg.com/primereact/resources/themes/vela-blue/theme.css" },
+    { "label": "Vela Green (Dark)", "value": "https://unpkg.com/primereact/resources/themes/vela-green/theme.css" },
+    { "label": "Vela Orange (Dark)", "value": "https://unpkg.com/primereact/resources/themes/vela-orange/theme.css" },
+    { "label": "Vela Purple (Dark)", "value": "https://unpkg.com/primereact/resources/themes/vela-purple/theme.css" },
+    { "label": "Arya Blue (Dark)", "value": "https://unpkg.com/primereact/resources/themes/arya-blue/theme.css" },
+    { "label": "Arya Green (Dark)", "value": "https://unpkg.com/primereact/resources/themes/arya-green/theme.css" },
+    { "label": "Arya Orange (Dark)", "value": "https://unpkg.com/primereact/resources/themes/arya-orange/theme.css" },
+    { "label": "Arya Purple (Dark)", "value": "https://unpkg.com/primereact/resources/themes/arya-purple/theme.css" },
+    { "label": "Nova Light", "value": "https://unpkg.com/primereact/resources/themes/nova/theme.css" },
+    { "label": "Nova Colored", "value": "https://unpkg.com/primereact/resources/themes/nova-colored/theme.css" },
+    { "label": "Nova Dark", "value": "https://unpkg.com/primereact/resources/themes/nova-dark/theme.css" },
+    { "label": "Fluent Light", "value": "https://unpkg.com/primereact/resources/themes/fluent-light/theme.css" },
+    { "label": "Soho Light", "value": "https://unpkg.com/primereact/resources/themes/soho-light/theme.css" },
+    { "label": "Soho Dark", "value": "https://unpkg.com/primereact/resources/themes/soho-dark/theme.css" },
+    { "label": "Luna Amber", "value": "https://unpkg.com/primereact/resources/themes/luna-amber/theme.css" },
+    { "label": "Luna Blue", "value": "https://unpkg.com/primereact/resources/themes/luna-blue/theme.css" },
+    { "label": "Luna Green", "value": "https://unpkg.com/primereact/resources/themes/luna-green/theme.css" },
+    { "label": "Luna Pink", "value": "https://unpkg.com/primereact/resources/themes/luna-pink/theme.css" }
+  ]
+}
